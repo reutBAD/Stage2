@@ -1,0 +1,21 @@
+Image_ID,Paper,Object,Area_Percentage
+IMG_01,ReFIR,man,2.03
+IMG_01,ReFIR,sheep,19.8
+IMG_02,ReFIR,coffee cup,26.77
+IMG_02,ReFIR,pastry,26.2
+IMG_03,ReFIR,player,3.65
+IMG_03,ReFIR,football,0.0
+IMG_04,OmniPaint,player,13.51
+IMG_04,OmniPaint,baseball,0.0
+IMG_05,OmniPaint,boat,18.44
+IMG_05,OmniPaint,water,42.08
+IMG_06,OmniPaint,cat,33.6
+IMG_06,OmniPaint,sink,36.35
+IMG_07,OmniPaint,man,7.69
+IMG_07,OmniPaint,dog,2.27
+IMG_08,Magnet,elephant,15.35
+IMG_08,Magnet,tree,24.35
+IMG_09,Magnet,ship,12.45
+IMG_09,Magnet,ocean,28.08
+IMG_10,Magnet,sofa,7.91
+IMG_10,Magnet,window,11.74

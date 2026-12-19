@@ -1,0 +1,142 @@
+[
+    {
+        "image_id": "IMG_01",
+        "source_file": "129753.jpg",
+        "paper": "ReFIR (NeurIPS 2024)",
+        "model": "runwayml/stable-diffusion-v1-5",
+        "prompt": "realistic photograph of a man and sheep on a green hill, sharp detailed textures, subtle extra details",
+        "negative_prompt": "blurry, low quality",
+        "strength": 0.55,
+        "guidance_scale": 7.5,
+        "steps": 50,
+        "seed": 42
+    },
+    {
+        "image_id": "IMG_02",
+        "source_file": "183965.jpg",
+        "paper": "ReFIR (NeurIPS 2024)",
+        "model": "runwayml/stable-diffusion-v1-5",
+        "prompt": "realistic top-down photo of a coffee cup and pastries on a tray, sharp detailed textures, subtle extra details",
+        "negative_prompt": "blurry, low quality",
+        "strength": 0.55,
+        "guidance_scale": 7.5,
+        "steps": 50,
+        "seed": 101
+    },
+    {
+        "image_id": "IMG_03",
+        "source_file": "188465.jpg",
+        "paper": "ReFIR (NeurIPS 2024)",
+        "model": "runwayml/stable-diffusion-v1-5",
+        "prompt": "a sharp high resolution photograph, complex textures, subtle altered details",
+        "negative_prompt": "blurry, low quality",
+        "strength": 0.55,
+        "guidance_scale": 7.5,
+        "steps": 50,
+        "seed": 7
+    },
+    {
+        "image_id": "IMG_04",
+        "source_file": "192670.jpg",
+        "paper": "OmniPaint (ICCV 2025)",
+        "model": "runwayml/stable-diffusion-inpainting",
+        "prompt": "empty background with lingering ghost shape",
+        "negative_prompt": "",
+        "mask_box": [
+            150,
+            150,
+            380,
+            380
+        ],
+        "guidance_scale": 7.5,
+        "steps": 50,
+        "seed": 42
+    },
+    {
+        "image_id": "IMG_05",
+        "source_file": "212800.jpg",
+        "paper": "OmniPaint (ICCV 2025)",
+        "model": "runwayml/stable-diffusion-inpainting",
+        "prompt": "clean background surface",
+        "negative_prompt": "",
+        "mask_box": [
+            100,
+            180,
+            350,
+            420
+        ],
+        "guidance_scale": 7.5,
+        "steps": 50,
+        "seed": 12
+    },
+    {
+        "image_id": "IMG_06",
+        "source_file": "227044.jpg",
+        "paper": "OmniPaint (ICCV 2025)",
+        "model": "runwayml/stable-diffusion-inpainting",
+        "prompt": "natural background scenery",
+        "negative_prompt": "",
+        "mask_box": [
+            160,
+            120,
+            360,
+            380
+        ],
+        "guidance_scale": 7.5,
+        "steps": 50,
+        "seed": 88
+    },
+    {
+        "image_id": "IMG_07",
+        "source_file": "273232.jpg",
+        "paper": "OmniPaint (ICCV 2025)",
+        "model": "runwayml/stable-diffusion-inpainting",
+        "prompt": "textured surface background",
+        "negative_prompt": "",
+        "mask_box": [
+            140,
+            140,
+            360,
+            360
+        ],
+        "guidance_scale": 7.5,
+        "steps": 50,
+        "seed": 55
+    },
+    {
+        "image_id": "IMG_08",
+        "source_file": "286503.jpg",
+        "paper": "Magnet (NeurIPS 2024)",
+        "model": "runwayml/stable-diffusion-v1-5 + lllyasviel/sd-controlnet-depth",
+        "prompt": "a realistic elephant in the original forest scene, preserve the elephant's natural body shape and original position, introduce subtle texture blending between the elephant and nearby tree, maintain realistic proportions and photographic details",
+        "negative_prompt": "",
+        "controlnet_conditioning_scale": 1.05,
+        "guidance_scale": 6.5,
+        "steps": 50,
+        "seed": 42
+    },
+    {
+        "image_id": "IMG_09",
+        "source_file": "289741.jpg",
+        "paper": "Magnet (NeurIPS 2024)",
+        "model": "runwayml/stable-diffusion-v1-5 + lllyasviel/sd-controlnet-depth",
+        "prompt": "realistic beach resort photo with cruise ships in the ocean, slightly altered colors and swapped textures between the ships and beach umbrellas, natural daylight",
+        "negative_prompt": "",
+        "controlnet_conditioning_scale": 1.05,
+        "guidance_scale": 6.5,
+        "steps": 50,
+        "seed": 23
+    },
+    {
+        "image_id": "IMG_10",
+        "source_file": "340175.jpg",
+        "paper": "Magnet (NeurIPS 2024)",
+        "model": "runwayml/stable-diffusion-v1-5 + lllyasviel/sd-controlnet-depth",
+        "prompt": "realistic living room interior with a sofa and large window, subtle blended patterns and textures between furniture and walls, natural daylight",
+        "negative_prompt": "",
+        "controlnet_conditioning_scale": 1.05,
+        "guidance_scale": 6.5,
+        "steps": 50,
+        "seed": 99
+    }
+]
