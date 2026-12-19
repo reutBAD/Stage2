@@ -12,9 +12,6 @@ In this project, we built an end-to-end experimental pipeline to generate and qu
 3. We applied **CLIPSeg** segmentation (`THRESHOLD = 0.25`) to compute the **pixel area percentage** assigned to each predefined target object label in the generated images.
 4. We exported and documented the **exact prompts, generation settings, and model names/versions** (`generation_settings_final.json`) alongside all visual masks and CSV metrics for full transparency and reproducibility.
 
-> **Important Note on Measurement:**  
-> CLIPSeg measures the **pixel area percentage** assigned to predefined text labels based on a probability threshold (`THRESHOLD = 0.25`). It does **not** verify whether an object truly exists in the image or measure overall model accuracy.
-
 ---
 
 ## Background on the Evaluated Methods
