@@ -28,7 +28,7 @@ To examine different forms of visual manipulation and potential hallucinations, 
 ## Repository Structure
 
 ```text
-├── Stage2_Notebook.ipynb          # Full Colab/Scientific Python notebook (replace with exact filename)
+├── Stage_2_Implementation_in_Scientific_Python_and_Generating_Hallucination.ipynb         
 ├── stage2_outputs.zip             # Exported archive of all final deliverables
 │   ├── dataset_final/             # 10 original images and 10 generated (hallucinated) images
 │   └── outputs_final/             # Segmentation masks, quantitative CSV results, plots, and JSON settings
