@@ -58,16 +58,8 @@ To examine different forms of visual manipulation and potential hallucinations, 
 
 ---
 
-## How to Run
-
-1. Open the notebook in **Google Colab** (GPU runtime recommended).
-2. Run all cells sequentially to install dependencies, generate the images, run CLIPSeg segmentation (`THRESHOLD = 0.25`), export the CSV metrics and comparison plots, and download `stage2_outputs.zip`.
-3. Inspect `outputs_final/generation_settings_final.json` to verify exact prompts and parameters.
-
----
-
 ## Authors & Submission
 
-- **Authors:** *(Your Name & Partner's Name)*
+- **Authors:** *Shalev Levi 313281222, Reut Badnani 322284688*
 - **Stage:** Stage 2 – Implementation in Scientific Python and Generating Hallucinations on a Known Dataset
 - **Submission Deadline:** December 24, 2026
